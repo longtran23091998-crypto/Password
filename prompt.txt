@@ -1,0 +1,18 @@
+Đọc đoạn Legacy Code của hệ thống đăng nhập ngân hàng và xác định các lỗi về bảo mật, Type Coercion và cấu trúc if-else lồng nhau.
+
+Giải thích Type Coercion trong JavaScript và cho ví dụ thực tế trong hệ thống đăng nhập.
+
+Refactor hàm checkLogin bằng kỹ thuật Early Return để loại bỏ if-else lồng nhau.
+
+Thay các biểu thức như:
+
+if(x == true)
+
+bằng cách viết ngắn gọn hơn.
+
+
+Viết lại hàm checkLogin theo chuẩn Clean Code, sử dụng ===, Early Return và đặt tên biến rõ nghĩa.
+
+Sinh các test case bất thường cho hệ thống đăng nhập để kiểm tra lỗi Type Coercion.
+
+Đóng vai Security Engineer và review hệ thống đăng nhập. Tìm các lỗ hổng liên quan đến so sánh dữ liệu.
